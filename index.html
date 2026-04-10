@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAGAS STORE</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #000000 0%, #1a1a1a 50%, #2b2b2b 100%);
+    color: white;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 20px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+    font-weight: bold;
+}
+
+/* HERO IMAGE */
+.hero-img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    filter: brightness(0.7);
+}
+
+/* CONTAINER */
+.container {
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 20px rgba(255,255,255,0.5);
+    transition: 0.3s;
+}
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* TEXT ANIMATION */
+.type span {
+    display: block;
+    opacity: 0;
+    transform: translateY(10px);
+    animation: muncul 0.8s forwards;
+}
+.type span:nth-child(1){animation-delay:0.3s;}
+.type span:nth-child(2){animation-delay:0.6s;}
+.type span:nth-child(3){animation-delay:0.9s;}
+
+@keyframes muncul {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* CONTENT */
+#content {
+    display: none;
+    max-width: 800px;
+    margin: auto;
+    text-align: left;
+    line-height: 1.7;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ROKET */
+.rocket {
+    position: fixed;
+    font-size: 22px;
+    opacity: 0.06;
+    z-index: 1;
+    animation: naik linear infinite;
+}
+
+@keyframes naik {
+    0% { transform: translateY(100vh); }
+    100% { transform: translateY(-10vh); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">🚀 BAGAS STORE</div>
+
+<!-- ROKET RANDOM -->
+<div class="rocket" style="left:5%; animation-duration:5s;">🚀</div>
+<div class="rocket" style="left:15%; animation-duration:6s;">🚀</div>
+<div class="rocket" style="left:25%; animation-duration:4.5s;">🚀</div>
+<div class="rocket" style="left:35%; animation-duration:6.5s;">🚀</div>
+<div class="rocket" style="left:45%; animation-duration:5.5s;">🚀</div>
+<div class="rocket" style="left:55%; animation-duration:6s;">🚀</div>
+<div class="rocket" style="left:65%; animation-duration:4.8s;">🚀</div>
+<div class="rocket" style="left:75%; animation-duration:5.8s;">🚀</div>
+<div class="rocket" style="left:85%; animation-duration:6.2s;">🚀</div>
+<div class="rocket" style="left:95%; animation-duration:5s;">🚀</div>
+
+<div class="container">
+
+<!-- HOME -->
+<div id="home">
+
+<img src="https://files.catbox.moe/qvshli.jpg" class="hero-img">
+
+<h1>SEWA BOT WHATSAPP MURAH & BERKUALITAS</h1>
+
+<div class="type">
+<span>Butuh bot WA buat usaha, grup, atau seru-seruan?</span>
+<span>Tenang, di sini tempatnya!</span>
+<span>Cepat, murah, dan anti ribet 💯</span>
+</div>
+
+<button class="btn" onclick="tampil()">🔥 Sewa Sekarang</button>
+
+<h2 style="margin-top:50px;">Kenapa Pilih <span style="color:#fff;">BAGAS STORE?</span></h2>
+
+<div class="card">
+    ⚡ <b>Provisioning Instan</b><br>
+    Server langsung aktif tanpa nunggu
+</div>
+
+<div class="card">
+    💳 <b>Bayar via QRIS</b><br>
+    Pembayaran mudah & cepat
+</div>
+
+<div class="card">
+    🛡 <b>Auto Manage</b><br>
+    Auto-renew & notifikasi otomatis
+</div>
+
+<!-- CONTENT -->
+<div id="content">
+
+<h2>🤖 FITUR BOT</h2>
+<p>
+✅ Auto Respon Chat<br>
+✅ Download TikTok / YouTube<br>
+✅ Sticker Otomatis<br>
+✅ Game Seru di Grup<br>
+✅ Anti Link & Anti Spam<br>
+✅ Menu All-in-One
+</p>
+
+<h2>💰 HARGA SEWA</h2>
+<p>
+🔰 3 Hari — 1K<br>
+🔰 6 Hari — 1,5K<br>
+🔰 9 Hari — 2K<br>
+🔰 12 Hari — 2,5K<br>
+🔰 15 Hari — 3K<br>
+🔰 30 Hari — 5K<br>
+🚀 Permanen — 15K
+</p>
+
+<h2>⭐ KEUNGGULAN</h2>
+<div class="card">🚀 Fast Respon Admin</div>
+<div class="card">🔒 Aman & Private</div>
+<div class="card">⚙️ Bot Stabil 24 Jam</div>
+<div class="card">💬 Support Bantuan</div>
+<div class="card">🎯 Cocok Buat Jualan / Grup / Pribadi</div>
+
+<h2>📞 KONTAK</h2>
+<p>📱 089518285735</p>
+
+<a href="https://wa.me/6289518285735" class="btn">📞 Hubungi Admin</a>
+
+</div>
+
+</div>
+
+<script>
+function tampil() {
+    document.getElementById("home").style.display = "none";
+    document.getElementById("content").style.display = "block";
+}
+</script>
+
+</body>
+</html>
